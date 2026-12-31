@@ -1,3 +1,3 @@
 #!/bin/bash
-echo "Hello from DevOps Lab!"
+echo "Hello Oops!"
 date
