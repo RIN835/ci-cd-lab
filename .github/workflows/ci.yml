@@ -9,3 +9,5 @@ jobs:
         uses: actions/checkout@v4
       - name: Run hello script
         run: ./hello.sh
+      - name: Run automated test
+        run: ./test.sh
